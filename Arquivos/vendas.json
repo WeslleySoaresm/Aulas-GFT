@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Nome_Produto": "Camisa",
+    "Preco": 20.0,
+    "DataVenda": "2025-12-25T20:48:32.332189+00:00"
+  },
+  {
+    "Id": 2,
+    "Nome_Produto": "Calça",
+    "Preco": 200.0,
+    "DataVenda": "2025-12-25T20:48:32.332256+00:00"
+  }
+]
